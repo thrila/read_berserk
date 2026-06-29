@@ -1,5 +1,14 @@
 import { useEffect, useState } from 'react';
 import './index.css';
+import img1 from './assets/1.jpg'
+import img2 from './assets/2.jpg'
+import img3 from './assets/3.jpg'
+import img4 from './assets/4.jpg'
+import img5 from './assets/5.jpg'
+import img6 from './assets/6.jpg'
+import img7 from './assets/7.jpg'
+import img8 from './assets/8.jpg'
+import img9 from './assets/9.jpg'
 
 const REASONS = [
   {
@@ -64,42 +73,42 @@ const CHARS = [
 // Gallery images — official wiki/promotional art from the Berserk fandom wiki
 const GALLERY = [
   {
-    src: 'https://static.wikia.nocookie.net/berserk/images/5/50/Berserk_Manga_Vol_1.jpg',
+    src: img1,
     caption: 'Volume 1 — Where It Begins',
     tag: 'Manga Cover',
   },
   {
-    src: 'https://static.wikia.nocookie.net/berserk/images/6/6d/Berserk_Manga_Vol_38.jpg',
+    src: img2,
     caption: 'Volume 38 — The Boat to Elfhelm',
     tag: 'Manga Cover',
   },
   {
-    src: 'https://static.wikia.nocookie.net/berserk/images/3/3b/Berserk_Manga_Vol_13.jpg',
+    src: img3,
     caption: 'Volume 13 — The Eclipse',
     tag: 'Manga Cover',
   },
   {
-    src: 'https://static.wikia.nocookie.net/berserk/images/a/a6/Anime2016_Guts_Key_Visual.png',
+    src: img4,
     caption: 'Guts — The Black Swordsman',
     tag: 'Anime Key Art',
   },
   {
-    src: 'https://static.wikia.nocookie.net/berserk/images/2/2e/Griffith_anime_%282016%29.png',
+    src: img5,
     caption: 'Griffith — Before the Fall',
     tag: 'Anime Key Art',
   },
   {
-    src: 'https://static.wikia.nocookie.net/berserk/images/1/1d/Casca_2016_anime.png',
+    src: img6,
     caption: 'Casca — Warrior of the Hawk',
     tag: 'Anime Key Art',
   },
   {
-    src: 'https://static.wikia.nocookie.net/berserk/images/2/28/Skull_Knight_Anime_%282016%29.png',
+    src: img7,
     caption: 'Skull Knight — The Wandering Vagrant',
     tag: 'Anime Key Art',
   },
   {
-    src: 'https://static.wikia.nocookie.net/berserk/images/e/ec/Berserk_Manga_Vol_41.jpg',
+    src: img8,
     caption: 'Volume 41 — The Continuation',
     tag: 'Manga Cover',
   },
@@ -176,7 +185,7 @@ export default function App() {
           onClick={() => setMenuOpen(true)}
           aria-label="Open menu"
         >
-          <span/><span/><span/>
+          <span /><span /><span />
         </button>
       </nav>
 
@@ -231,7 +240,7 @@ export default function App() {
         <div className="hero-scroll" aria-hidden="true">
           <span>Scroll</span>
           <svg width="16" height="20" viewBox="0 0 16 20" fill="none">
-            <path d="M8 2v16M2 12l6 6 6-6" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"/>
+            <path d="M8 2v16M2 12l6 6 6-6" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
           </svg>
         </div>
       </section>
@@ -241,13 +250,13 @@ export default function App() {
         <div className="blood-divider" aria-hidden="true">
           <span className="rune-small">✦</span>
         </div>
-        <blockquote className="quote-text reveal" style={{marginTop: '3rem', marginBottom: '3rem'}}>
+        <blockquote className="quote-text reveal" style={{ marginTop: '3rem', marginBottom: '3rem' }}>
           In this world, is the destiny of mankind controlled by some transcendental entity or law?
           Is it like the hand of God, hovering above? At least, it is true that man has no control,
           even over his own will.
         </blockquote>
         <p className="quote-attr reveal">— Kentaro Miura, Berserk Vol. 3</p>
-        <div className="blood-divider" style={{marginTop: '3rem'}} aria-hidden="true">
+        <div className="blood-divider" style={{ marginTop: '3rem' }} aria-hidden="true">
           <span className="rune-small">✦</span>
         </div>
       </section>
@@ -255,7 +264,7 @@ export default function App() {
       {/* WHY READ */}
       <section className="why-section" id="why">
         <p className="section-label reveal">Six Reasons</p>
-        <h2 className="section-title reveal">Why Berserk is<br/>Unmissable</h2>
+        <h2 className="section-title reveal">Why Berserk is<br />Unmissable</h2>
         <p className="section-body reveal">
           Most stories ask you to enjoy them. Berserk demands something more.
           It is a work that treats its reader as an adult — capable of sitting
@@ -277,7 +286,7 @@ export default function App() {
         <div className="gallery-inner">
           <p className="section-label reveal">The Art</p>
           <h2 className="section-title reveal">Miura's Vision</h2>
-          <p className="section-body reveal" style={{marginBottom: '3rem'}}>
+          <p className="section-body reveal" style={{ marginBottom: '3rem' }}>
             Every volume cover is a statement. Every panel, a painting. Here is a glimpse
             into the world Kentaro Miura spent a lifetime building.
           </p>
@@ -300,7 +309,7 @@ export default function App() {
                     />
                     <div className="gallery-overlay">
                       <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round">
-                        <circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35M11 8v6M8 11h6"/>
+                        <circle cx="11" cy="11" r="8" /><path d="m21 21-4.35-4.35M11 8v6M8 11h6" />
                       </svg>
                     </div>
                   </div>
@@ -319,7 +328,7 @@ export default function App() {
       <section className="truth-section" id="legacy">
         <div className="truth-inner">
           <p className="section-label reveal">The Legacy</p>
-          <h2 className="truth-title reveal">35 Years.<br/>One Vision.</h2>
+          <h2 className="truth-title reveal">35 Years.<br />One Vision.</h2>
           <div className="truth-columns">
             <div className="truth-col">
               <p className="reveal">
@@ -329,7 +338,7 @@ export default function App() {
               </p>
               <p className="reveal">
                 The manga's influence is total. <strong>Dark Souls, Bloodborne, Dragon's Dogma,
-                Final Fantasy XIV</strong> — entire genres of dark fantasy exist because of the
+                  Final Fantasy XIV</strong> — entire genres of dark fantasy exist because of the
                 world Miura built. He did not follow a tradition. He became one.
               </p>
             </div>
@@ -343,7 +352,7 @@ export default function App() {
               <p className="reveal">
                 His studio, Studio Gaga, now continues the work with the blessing of his family,
                 guided by the notes and plans Miura left behind. <strong>The story continues,
-                because it must.</strong>
+                  because it must.</strong>
               </p>
             </div>
           </div>
@@ -392,7 +401,7 @@ export default function App() {
           <div className="cta-rune-wrap">
             <img src="/brand.jpg" alt="Brand of Sacrifice" className="cta-rune-img" />
           </div>
-          <h2 className="cta-title reveal">Your Eclipse<br/>Awaits</h2>
+          <h2 className="cta-title reveal">Your Eclipse<br />Awaits</h2>
           <p className="cta-body reveal">
             Every reader has a moment when Berserk shifts from a manga they're
             reading to a world they inhabit. You are about to find yours.
@@ -403,7 +412,7 @@ export default function App() {
             target="_blank"
             rel="noopener noreferrer"
             className="btn-primary reveal"
-            style={{fontSize: '0.85rem', padding: '1.1rem 3rem'}}
+            style={{ fontSize: '0.85rem', padding: '1.1rem 3rem' }}
           >
             Begin the Journey
           </a>
